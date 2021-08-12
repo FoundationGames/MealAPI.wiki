@@ -17,7 +17,7 @@ public class MyModMealAPI implements MealAPIInitializer {
 
 ### To manipulate fullness:
 You can directly interface with player fullness through the use of `PlayerFullnessUtil` ([Doc](https://foundationgames.github.io/Documentation/mealapi/io/github/foundationgames/mealapi/api/v0/PlayerFullnessUtil.html)). <br/>
-Keep in mind that methods in `PlayerFullnessUtil` can only be used on their respective sides (server specific methods can only be used on server, client specific methods can only be used on the client)
+Keep in mind that methods in `PlayerFullnessUtil` can only be used on their respective sides (server specific methods can only be used on server, client specific methods can only be used on the client). <br/>
 This example simply registers an event through Fabric API to restore 26 fullness to the player upon right clicking a gold block.
 ```java
 public class MyModMealAPI implements MealAPIInitializer {
