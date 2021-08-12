@@ -1,1 +1,1 @@
-Welcome to the MealAPI wiki!
+# Using the API:
